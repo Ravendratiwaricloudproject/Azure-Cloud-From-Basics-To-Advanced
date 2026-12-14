@@ -47,6 +47,7 @@ Cloud computing is the on-demand delivery of IT resources over the Internet with
 
 In other word:
 Cloud computing is a combination of cloud and computing, where cloud refers to remote servers accessed over the internet, and computing refers to data processing, storage, and networking performed using those servers.
+
 Note: In the cloud computing, the term “compute” describes the concepts and objects related to software Computation.
 
 # Why do we need Cloud Computing?
